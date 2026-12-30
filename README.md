@@ -1,26 +1,18 @@
-# Eventara — Event Planning Platform
+# Eventara · Event planning
 
-**Live Application:** [https://eventara-planner.vercel.app](https://eventara-planner.vercel.app)
+[Open Eventara](https://eventara-planner.vercel.app) · [Frontend](src/) · [API](api/)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Site-eventara--planner.vercel.app-E5A855?style=for-the-badge&logo=vercel)](https://eventara-planner.vercel.app)
-[![Production Build](https://img.shields.io/badge/Production%20Build-Passing%20(Vite%206)-10B981?style=for-the-badge&logo=vite)](https://github.com/aaryaninvincible/utsav-ai)
-[![Tech Stack](https://img.shields.io/badge/Stack-React%2018%20%7C%20TypeScript%20%7C%20Tailwind%20CSS-F59E0B?style=for-the-badge&logo=react)](https://react.dev)
+Plan a celebration around a date and a budget in Indian rupees. Eventara brings preparation milestones, vendor tracking, decor references and a calendar into one workspace.
 
----
+## Try a planning scenario
+
+Choose a wedding date and a ₹500,000 budget. Review the category allocations, then move the date forward a month and compare the preparation deadlines.
 
 ## 📸 Live Platform Interface Preview
 
 <p align="center">
   <img src="screenshot.png" width="90%" alt="Eventara Celebration Planning Platform Preview" />
 </p>
-
----
-
-## Overview
-
-**Eventara** is an editorial celebration and event-planning web application designed to help hosts plan, organize, and manage unforgettable occasions — from royal heritage weddings and milestone birthdays to college festivals, cultural gatherings, and corporate galas.
-
-It pairs an editorial luxury interface (supporting both **Dark Burgundy/Champagne** and **Warm Editorial Ivory Light Mode**) with practical planning tools including deterministic INR budget breakdowns, date-aware preparation milestones, vendor tracking, curated decor moodboards, and an interactive celebration calendar.
 
 ---
 
